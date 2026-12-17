@@ -43,7 +43,7 @@ jobs:
           version: "18.1"
 
       - name: Instalar Vulkan SDK
-        uses: jakoch/install-vulkan-sdk-action@fb5af4caf51a5bc592315f6a0699398558f2b539 # v1
+        uses: jakoch/install-vulkan-sdk-action@a1ad645e5ad5074820eecac037d488aa236da65c # v1
         with:
           vulkan_version: 1.4.350.0
           install_runtime: true
